@@ -19,6 +19,12 @@
 const obentoList = [
 
   {
+    date: "2026-11-26",
+    photo: "images/2026-11-26.webp",
+    comment: "ハンバーグ弁当　期末試験がんばれ〜♡",
+  },
+
+  {
     date: "2026-11-25",
     photo: "images/2026-11-25.webp",
     comment: "カジキのから揚げはお肉みたいな食感で食べやすいね♡",
