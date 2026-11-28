@@ -19,6 +19,12 @@
 const obentoList = [
 
   {
+    date: "2026-11-27",
+    photo: "images/2026-11-27.webp",
+    comment: "焼き鮭としらすのハーフ＆ハーフ　今日も試験頑張って♡",
+  },
+
+  {
     date: "2026-11-26",
     photo: "images/2026-11-26.webp",
     comment: "ハンバーグ弁当　期末試験がんばれ〜♡",
