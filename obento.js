@@ -740,6 +740,8 @@ const obentoList = [
 
 const oyasumiList = [
 
+  { date: "2026-11-30", note: "振替休日" },
+
   { date: "2026-09-24", note: "振替休日" },
 
   { from: "2026-09-20", to: "2026-09-21", note: "文化祭" },
