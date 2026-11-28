@@ -19,6 +19,12 @@
 const obentoList = [
 
   {
+    date: "2026-11-25",
+    photo: "images/2026-11-25.webp",
+    comment: "カジキのから揚げはお肉みたいな食感で食べやすいね♡",
+  },
+
+  {
     date: "2026-11-24",
     photo: "images/2026-11-24.webp",
     comment: "てりやきチキンにチーズをのせてみたよ♡",
