@@ -19,6 +19,12 @@
 const obentoList = [
 
   {
+    date: "2026-12-08",
+    photo: "images/2026-12-08.jpg",
+    comment: "山本ゆりさんのザクザクチキンつくってみたよ♡",
+  },
+
+  {
     date: "2026-12-07",
     photo: "images/2026-12-07.webp",
     comment: "ふるさと納税の常陸牛をつかったビビンパ弁当で元気になあれ",
