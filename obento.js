@@ -31,6 +31,12 @@ const obentoList = [
   },
 
   {
+    date: "2026-12-04",
+    photo: "images/2026-12-04.webp",
+    comment: "柿が熟してきてとっても甘いけどそろそろ終わりかな",
+  },
+
+  {
     date: "2026-11-30",
     photo: "images/2026-11-30.webp",
     comment: "いただいたさぬきうどんで、うどん弁当できたよ",
